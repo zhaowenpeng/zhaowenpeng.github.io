@@ -11,6 +11,11 @@
     <div class="wz-authors"><strong>Wenpeng Zhao</strong>, Rongfang Lyu, Jinming Zhang, Jili Pang, Jianming Zhang</div>
     <div class="wz-venue"><em>International Journal of Applied Earth Observation and Geoinformation</em> · 2024</div>
   </li>
+  <li>
+    <a class="wz-title" href="https://doi.org/10.7522/j.issn.1000-0240.2023.0091">Spatial-temporal variability of ecosystem services in Qilian Mountains from 2000 to 2020</a>
+    <div class="wz-authors"><strong>Wenpeng Zhao</strong>, Rongfang Lyu, Jili Pang, Jianming Zhang, Naiang Wang</div>
+    <div class="wz-venue"><em>Journal of Glaciology and Geocryology</em> · 2023 · In Chinese</div>
+  </li>
 </ul>
 <h3>Collaborative work</h3>
 <ul class="wz-papers">
@@ -43,6 +48,11 @@
     <a class="wz-title" href="https://doi.org/10.1016/j.ecoser.2022.101483">Towards a sustainable nature reserve management: Using Bayesian network to quantify the threat of disturbance to ecosystem services</a>
     <div class="wz-authors">Rongfang Lyu, <strong>Wenpeng Zhao</strong>, Jili Pang, Xiaolei Tian, Jianming Zhang, Naiang Wang</div>
     <div class="wz-venue"><em>Ecosystem Services</em> · 2022</div>
+  </li>
+  <li>
+    <a class="wz-title" href="https://doi.org/10.1016/j.ecolind.2022.108608">Non-linearity impacts of landscape pattern on ecosystem services and their trade-offs: A case study in the City Belt along the Yellow River in Ningxia, China</a>
+    <div class="wz-authors">Rongfang Lyu, <strong>Wenpeng Zhao</strong>, Xiaolei Tian, Jianming Zhang</div>
+    <div class="wz-venue"><em>Ecological Indicators</em> · 2022</div>
   </li>
 </ul>
 <p>More publications on <a href="https://scholar.google.com/citations?user=tYfXdycAAAAJ">Google Scholar</a> and <a href="https://orcid.org/0000-0003-4742-5519">ORCID</a>.</p>
