@@ -1,16 +1,14 @@
 # 📝 Publications
 
-<sup>*</sup> Corresponding author
-
 ## 2026
 
 <div class="paper-box"><div class="paper-box-image"><div style="width:100%; max-width:400px"><div class="badge">IJDE 2026</div><div aria-hidden="true" style="aspect-ratio:2 / 1"></div></div></div>
 <div class="paper-box-text" markdown="1">
 
 [Assessing disturbance-induced ecological vulnerability using interannual anomalies in the Hohhot–Baotou–Ordos–Yulin urban agglomeration](https://doi.org/10.1080/17538947.2026.2775259) \\
-Haowei Mu, Shanchuan Guo, Bo Yuan, Licheng Liu, Chunqiang Li, <strong><u>Wenpeng Zhao</u></strong>, Chenghan Yang, Dong Xu, Xuecao Li, Peijun Du<sup>*</sup>
+Haowei Mu, Shanchuan Guo, Bo Yuan, Licheng Liu, Chunqiang Li, <strong style="color:#a04444">Wenpeng Zhao</strong>, Chenghan Yang, Dong Xu, Xuecao Li, Peijun Du<sup style="font-size:1.05em; font-weight:700; top:-0.25em">*</sup>
 
-*International Journal of Digital Earth*, 2026.
+<strong><em>International Journal of Digital Earth</em></strong>, 2026.
 
 [**Paper**](https://doi.org/10.1080/17538947.2026.2775259)
 
@@ -22,9 +20,9 @@ Haowei Mu, Shanchuan Guo, Bo Yuan, Licheng Liu, Chunqiang Li, <strong><u>Wenpeng
 <div class="paper-box-text" markdown="1">
 
 [Spatiotemporal Evolution and Explainable Analysis of Grassland Vulnerability in the Hohhot-Baotou-Ordos-Yulin Urban Agglomeration](https://doi.org/10.13203/j.whugis20260234) \\
-Peijun Du, <strong><u>Wenpeng Zhao</u></strong>, Shanchuan Guo, Chunqiang Li, Bing Wang, Haowei Mu
+Peijun Du, <strong style="color:#a04444">Wenpeng Zhao</strong>, Shanchuan Guo, Chunqiang Li, Bing Wang, Haowei Mu
 
-*Geomatics and Information Science of Wuhan University*, 2026.
+<strong><em>Geomatics and Information Science of Wuhan University</em></strong>, 2026.
 
 [**Paper**](https://doi.org/10.13203/j.whugis20260234)
 
@@ -36,9 +34,9 @@ Peijun Du, <strong><u>Wenpeng Zhao</u></strong>, Shanchuan Guo, Chunqiang Li, Bi
 <div class="paper-box-text" markdown="1">
 
 [Basin-Wide Monitoring and PIM Parameter Inversion of Mining Subsidence Using UAV-LiDAR](https://doi.org/10.3390/app16178652) \\
-Hairui Li, Yaojun Zhang, <strong><u>Wenpeng Zhao</u></strong>, Bing Wang, Yimin Liu, Zhi Yue, Ersheng Zha<sup>*</sup>
+Hairui Li, Yaojun Zhang, <strong style="color:#a04444">Wenpeng Zhao</strong>, Bing Wang, Yimin Liu, Zhi Yue, Ersheng Zha<sup style="font-size:1.05em; font-weight:700; top:-0.25em">*</sup>
 
-*Applied Sciences*, 2026.
+<strong><em>Applied Sciences</em></strong>, 2026.
 
 [**Paper**](https://doi.org/10.3390/app16178652)
 
@@ -50,9 +48,9 @@ Hairui Li, Yaojun Zhang, <strong><u>Wenpeng Zhao</u></strong>, Bing Wang, Yimin 
 <div class="paper-box-text" markdown="1">
 
 [A weakly supervised approach for large-scale agricultural parcel extraction from VHR imagery via foundation models and adaptive noise correction](https://doi.org/10.1016/j.isprsjprs.2026.01.030) \\
-<strong><u>Wenpeng Zhao</u></strong>, Shanchuan Guo, Xueliang Zhang, Pengfei Tang, Xiaoquan Pan, Haowei Mu, Chenghan Yang, Zilong Xia, Zheng Wang, Jun Du, Peijun Du<sup>*</sup>
+<strong style="color:#a04444">Wenpeng Zhao</strong>, Shanchuan Guo, Xueliang Zhang, Pengfei Tang, Xiaoquan Pan, Haowei Mu, Chenghan Yang, Zilong Xia, Zheng Wang, Jun Du, Peijun Du<sup style="font-size:1.05em; font-weight:700; top:-0.25em">*</sup>
 
-*ISPRS Journal of Photogrammetry and Remote Sensing*, 2026.
+<strong><em>ISPRS Journal of Photogrammetry and Remote Sensing</em></strong>, 2026.
 
 [**Paper**](https://doi.org/10.1016/j.isprsjprs.2026.01.030) | [**Code**](https://github.com/zhaowenpeng/WSPE)
 
@@ -64,9 +62,9 @@ Hairui Li, Yaojun Zhang, <strong><u>Wenpeng Zhao</u></strong>, Bing Wang, Yimin 
 <div class="paper-box-text" markdown="1">
 
 [A Novel Spectral Index for Photovoltaic Array Mapping Using Satellite Imagery Across Complex Deployment Scenarios and Temporal Variations](https://doi.org/10.1109/tgrs.2026.3705884) \\
-Xiaoquan Pan, Zilong Xia, Shanchuan Guo, Pengfei Tang, <strong><u>Wenpeng Zhao</u></strong>, Peng Zhang, Peijun Du
+Xiaoquan Pan, Zilong Xia, Shanchuan Guo, Pengfei Tang, <strong style="color:#a04444">Wenpeng Zhao</strong>, Peng Zhang, Peijun Du
 
-*IEEE Transactions on Geoscience and Remote Sensing*, 2026.
+<strong><em>IEEE Transactions on Geoscience and Remote Sensing</em></strong>, 2026.
 
 [**Paper**](https://doi.org/10.1109/tgrs.2026.3705884)
 
@@ -80,9 +78,9 @@ Xiaoquan Pan, Zilong Xia, Shanchuan Guo, Pengfei Tang, <strong><u>Wenpeng Zhao</
 <div class="paper-box-text" markdown="1">
 
 [Ecosystem disturbance vulnerability assessment considering human impact decoupling and temporal anomalies](https://doi.org/10.2139/ssrn.5876814) \\
-Haowei Mu, Shanchuan Guo, Bo Yuan, Licheng Liu, <strong><u>Wenpeng Zhao</u></strong>, Chenghan Yang, Dong Xu, Xuecao Li, Peijun Du<sup>*</sup>
+Haowei Mu, Shanchuan Guo, Bo Yuan, Licheng Liu, <strong style="color:#a04444">Wenpeng Zhao</strong>, Chenghan Yang, Dong Xu, Xuecao Li, Peijun Du<sup style="font-size:1.05em; font-weight:700; top:-0.25em">*</sup>
 
-*SSRN preprint*, 2025.
+<strong><em>SSRN preprint</em></strong>, 2025.
 
 [**Paper**](https://doi.org/10.2139/ssrn.5876814)
 
@@ -96,9 +94,9 @@ Haowei Mu, Shanchuan Guo, Bo Yuan, Licheng Liu, <strong><u>Wenpeng Zhao</u></str
 <div class="paper-box-text" markdown="1">
 
 [A fast hybrid approach for continuous land cover change monitoring and semantic segmentation using satellite time series](https://doi.org/10.1016/j.jag.2024.104222) \\
-<strong><u>Wenpeng Zhao</u></strong>, Rongfang Lyu<sup>*</sup>, Jinming Zhang, Jili Pang, Jianming Zhang
+<strong style="color:#a04444">Wenpeng Zhao</strong>, Rongfang Lyu<sup style="font-size:1.05em; font-weight:700; top:-0.25em">*</sup>, Jinming Zhang, Jili Pang, Jianming Zhang
 
-*International Journal of Applied Earth Observation and Geoinformation*, 2024.
+<strong><em>International Journal of Applied Earth Observation and Geoinformation</em></strong>, 2024.
 
 [**Paper**](https://doi.org/10.1016/j.jag.2024.104222) | [**Code**](https://github.com/zhaowenpeng/CCDC-BEAST-DEEPLABV3PLUS)
 
@@ -112,9 +110,9 @@ Haowei Mu, Shanchuan Guo, Bo Yuan, Licheng Liu, <strong><u>Wenpeng Zhao</u></str
 <div class="paper-box-text" markdown="1">
 
 [Spatial-temporal variability of ecosystem services in Qilian Mountains from 2000 to 2020](https://doi.org/10.7522/j.issn.1000-0240.2023.0091) \\
-<strong><u>Wenpeng Zhao</u></strong>, Rongfang Lyu, Jili Pang, Jianming Zhang, Naiang Wang
+<strong style="color:#a04444">Wenpeng Zhao</strong>, Rongfang Lyu, Jili Pang, Jianming Zhang, Naiang Wang
 
-*Journal of Glaciology and Geocryology*, 2023.
+<strong><em>Journal of Glaciology and Geocryology</em></strong>, 2023.
 
 [**Paper**](https://doi.org/10.7522/j.issn.1000-0240.2023.0091)
 
@@ -126,9 +124,9 @@ Haowei Mu, Shanchuan Guo, Bo Yuan, Licheng Liu, <strong><u>Wenpeng Zhao</u></str
 <div class="paper-box-text" markdown="1">
 
 [How to optimize the 2D/3D urban thermal environment: Insights derived from UAV LiDAR/multispectral data and multi-source remote sensing data](https://doi.org/10.1016/j.scs.2022.104287) \\
-Rongfang Lyu<sup>*</sup>, Jili Pang, Xiaolei Tian, <strong><u>Wenpeng Zhao</u></strong>, Jianming Zhang<sup>*</sup>
+Rongfang Lyu<sup style="font-size:1.05em; font-weight:700; top:-0.25em">*</sup>, Jili Pang, Xiaolei Tian, <strong style="color:#a04444">Wenpeng Zhao</strong>, Jianming Zhang<sup style="font-size:1.05em; font-weight:700; top:-0.25em">*</sup>
 
-*Sustainable Cities and Society*, 2023.
+<strong><em>Sustainable Cities and Society</em></strong>, 2023.
 
 [**Paper**](https://doi.org/10.1016/j.scs.2022.104287)
 
@@ -142,9 +140,9 @@ Rongfang Lyu<sup>*</sup>, Jili Pang, Xiaolei Tian, <strong><u>Wenpeng Zhao</u></
 <div class="paper-box-text" markdown="1">
 
 [Towards a sustainable nature reserve management: Using Bayesian network to quantify the threat of disturbance to ecosystem services](https://doi.org/10.1016/j.ecoser.2022.101483) \\
-Rongfang Lyu, <strong><u>Wenpeng Zhao</u></strong>, Jili Pang, Xiaolei Tian, Jianming Zhang<sup>*</sup>, Naiang Wang
+Rongfang Lyu, <strong style="color:#a04444">Wenpeng Zhao</strong>, Jili Pang, Xiaolei Tian, Jianming Zhang<sup style="font-size:1.05em; font-weight:700; top:-0.25em">*</sup>, Naiang Wang
 
-*Ecosystem Services*, 2022.
+<strong><em>Ecosystem Services</em></strong>, 2022.
 
 [**Paper**](https://doi.org/10.1016/j.ecoser.2022.101483)
 
@@ -156,9 +154,9 @@ Rongfang Lyu, <strong><u>Wenpeng Zhao</u></strong>, Jili Pang, Xiaolei Tian, Jia
 <div class="paper-box-text" markdown="1">
 
 [Land Use Zoning Management to Coordinate the Supply–Demand Imbalance of Ecosystem Services: A Case Study in the City Belt Along the Yellow River in Ningxia, China](https://doi.org/10.3389/fenvs.2022.911190) \\
-Rongfang Lyu<sup>*</sup>, Keith C. Clarke, Xiaolei Tian, <strong><u>Wenpeng Zhao</u></strong>, Jili Pang, Jianming Zhang<sup>*</sup>
+Rongfang Lyu<sup style="font-size:1.05em; font-weight:700; top:-0.25em">*</sup>, Keith C. Clarke, Xiaolei Tian, <strong style="color:#a04444">Wenpeng Zhao</strong>, Jili Pang, Jianming Zhang<sup style="font-size:1.05em; font-weight:700; top:-0.25em">*</sup>
 
-*Frontiers in Environmental Science*, 2022.
+<strong><em>Frontiers in Environmental Science</em></strong>, 2022.
 
 [**Paper**](https://doi.org/10.3389/fenvs.2022.911190)
 
@@ -170,9 +168,9 @@ Rongfang Lyu<sup>*</sup>, Keith C. Clarke, Xiaolei Tian, <strong><u>Wenpeng Zhao
 <div class="paper-box-text" markdown="1">
 
 [Non-linearity impacts of landscape pattern on ecosystem services and their trade-offs: A case study in the City Belt along the Yellow River in Ningxia, China](https://doi.org/10.1016/j.ecolind.2022.108608) \\
-Rongfang Lyu<sup>*</sup>, <strong><u>Wenpeng Zhao</u></strong>, Xiaolei Tian, Jianming Zhang
+Rongfang Lyu<sup style="font-size:1.05em; font-weight:700; top:-0.25em">*</sup>, <strong style="color:#a04444">Wenpeng Zhao</strong>, Xiaolei Tian, Jianming Zhang
 
-*Ecological Indicators*, 2022.
+<strong><em>Ecological Indicators</em></strong>, 2022.
 
 [**Paper**](https://doi.org/10.1016/j.ecolind.2022.108608)
 
