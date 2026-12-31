@@ -1,15 +1,19 @@
 ---
 permalink: /
 title: ""
-excerpt: "Wenpeng Zhao studies agricultural parcel mapping and land cover change with satellite imagery at Nanjing University."
+excerpt: ""
 author_profile: true
-redirect_from:
+redirect_from: 
   - /about/
   - /about.html
 ---
-<div class="wz-home" id="about-me">
+<span class='anchor' id='about-me'></span>
 {% include_relative includes/intro.md %}
+
+{% include_relative includes/news.md %}
+
 {% include_relative includes/pub.md %}
-{% include_relative includes/projects.md %}
-{% include_relative includes/background.md %}
-</div>
+
+{% include_relative includes/honers.md %}
+
+{% include_relative includes/others.md %}

@@ -1,11 +1,26 @@
+# main links links
 main:
-  - title: "Research"
-    url: "#research"
+  - title: "About Me"
+    url: "/#about-me"
+
+  - title: "News"
+    url: "/#-news"
+
   - title: "Publications"
-    url: "#publications"
-  - title: "Code"
-    url: "#code"
-  - title: "Education"
-    url: "#education"
-  - title: "Awards"
-    url: "#awards"
+    url: "/#-publications"
+
+  - title: "Honors and Awards"
+    url: "/#-honors-and-awards"
+
+  - title: "Educations"
+    url: "/#-educations"
+
+  - title: "Conference Oral Presentation"
+    url: "/#-conference-oral-presentation"
+
+  - title: "Work and Internships"
+    url: "/#-work-and-internships"
+
+  - title: "Cover Letter"
+    url: "/#-cover-letter"
+
