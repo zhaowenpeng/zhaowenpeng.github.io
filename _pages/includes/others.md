@@ -10,11 +10,30 @@
 
 # 💻 Work and Internships
 
-- To be updated.
+**Research projects at Nanjing University**
+
+- *2025.09 – Present* · **Crop classification and fallow field detection.** I use Landsat time series to study farmland abandonment and cultivation intensity, and explore knowledge distillation for large-scale crop mapping.
+- *2024.09 – 2025.09* · **Agricultural parcel extraction.** I developed [WSPE](https://github.com/zhaowenpeng/WSPE) to delineate fields in high-resolution imagery using coarse public labels.
+
+**Research at Lanzhou University**
+
+- *2022.01 – 2023.04* · **Master’s thesis.** I combined change detection and semantic segmentation to map land cover across multiple years with Landsat data.
+- *2021.06 – 2022.01* · **Ecosystem services.** I studied how natural and human disturbances affect carbon storage, water yield and habitat quality in the Qilian Mountains.
 
 # 🌈 Cover Letter
 
-- To be updated.
+Dear colleagues,
+
+I am a Ph.D. student in Geography at Nanjing University, working with Prof. Peijun Du. I am interested in collaborating with researchers who use satellite observations to study agricultural land use.
+
+A question that guides my work is how to map individual fields when the available training labels are much coarser than the imagery. In our WSPE study, we used publicly available 10 m data to guide field delineation in 0.5 m imagery. I now use satellite time series to study what grows in those fields and when they are left fallow.
+
+My work builds on my master’s research at Lanzhou University, where I studied land cover change and ecosystem services. I would welcome discussions about testing field mapping methods across agricultural regions, sharing reference datasets or comparing approaches to crop monitoring.
+
+Please feel free to [contact me](mailto:{{ site.author.email }}) if our research interests overlap.
+
+Best regards,<br>
+Wenpeng Zhao
 
 <h1 id="visitors">🌍 Visitors</h1>
 <div style="width:100%; text-align:center; margin-bottom:2rem">
