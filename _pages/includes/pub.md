@@ -2,7 +2,7 @@
 
 ## 2026
 
-<div class="paper-box"><div class="paper-box-image"><div style="width:100%; max-width:400px"><div class="badge">IJDE 2026</div><div aria-hidden="true" style="aspect-ratio:2 / 1"></div></div></div>
+<div class="paper-box"><div class="paper-box-image"><div style="width:100%; max-width:400px"><div class="badge">IJDE 2026</div><a href="images/ijde-devi.png"><img src="images/ijde-devi.png" width="100%" style="display:block; aspect-ratio:2 / 1; object-fit:cover" alt="Ecological vulnerability assessment framework and regional thresholds"></a></div></div>
 <div class="paper-box-text" markdown="1">
 
 [Assessing disturbance-induced ecological vulnerability using interannual anomalies in the Hohhot–Baotou–Ordos–Yulin urban agglomeration](https://doi.org/10.1080/17538947.2026.2775259) \\
@@ -16,11 +16,11 @@ Haowei Mu, Shanchuan Guo, Bo Yuan, Licheng Liu, Chunqiang Li, <strong style="col
 </div>
 </div>
 
-<div class="paper-box"><div class="paper-box-image"><div style="width:100%; max-width:400px"><div class="badge">WHU GIS 2026</div><div aria-hidden="true" style="aspect-ratio:2 / 1"></div></div></div>
+<div class="paper-box"><div class="paper-box-image"><div style="width:100%; max-width:400px"><div class="badge">WHU GIS 2026</div><a href="images/whu-grassland.png"><img src="images/whu-grassland.png" width="100%" style="display:block; aspect-ratio:2 / 1; object-fit:cover" alt="SHAP values for factors affecting four grassland change classes"></a></div></div>
 <div class="paper-box-text" markdown="1">
 
 [Spatiotemporal Evolution and Explainable Analysis of Grassland Vulnerability in the Hohhot-Baotou-Ordos-Yulin Urban Agglomeration](https://doi.org/10.13203/j.whugis20260234) \\
-Peijun Du, <strong style="color:#a04444">Wenpeng Zhao</strong>, Shanchuan Guo, Chunqiang Li, Bing Wang, Haowei Mu
+Peijun Du<sup style="font-size:1.05em; font-weight:700; top:-0.25em">*</sup>, <strong style="color:#a04444">Wenpeng Zhao</strong>, Shanchuan Guo, Chunqiang Li, Bing Wang, Haowei Mu
 
 <strong><em>Geomatics and Information Science of Wuhan University</em></strong>, 2026.
 
@@ -58,33 +58,17 @@ Hairui Li, Yaojun Zhang, <strong style="color:#a04444">Wenpeng Zhao</strong>, Bi
 </div>
 </div>
 
-<div class="paper-box"><div class="paper-box-image"><div style="width:100%; max-width:400px"><div class="badge">IEEE TGRS 2026</div><div aria-hidden="true" style="aspect-ratio:2 / 1"></div></div></div>
+<div class="paper-box"><div class="paper-box-image"><div style="width:100%; max-width:400px"><div class="badge">IEEE TGRS 2026</div><a href="images/tgrs-pv.png"><img src="images/tgrs-pv.png" width="100%" style="display:block; aspect-ratio:2 / 1; object-fit:cover" alt="Satellite images of photovoltaic arrays across sites and seasons"></a></div></div>
 <div class="paper-box-text" markdown="1">
 
 [A Novel Spectral Index for Photovoltaic Array Mapping Using Satellite Imagery Across Complex Deployment Scenarios and Temporal Variations](https://doi.org/10.1109/tgrs.2026.3705884) \\
-Xiaoquan Pan, Zilong Xia, Shanchuan Guo, Pengfei Tang, <strong style="color:#a04444">Wenpeng Zhao</strong>, Peng Zhang, Peijun Du
+Xiaoquan Pan, Zilong Xia, Shanchuan Guo, Pengfei Tang, <strong style="color:#a04444">Wenpeng Zhao</strong>, Peng Zhang, Peijun Du<sup style="font-size:1.05em; font-weight:700; top:-0.25em">*</sup>
 
 <strong><em>IEEE Transactions on Geoscience and Remote Sensing</em></strong>, 2026.
 
 [**Paper**](https://doi.org/10.1109/tgrs.2026.3705884)
 
 - We developed a spectral index to map photovoltaic arrays across different installation settings and observation dates.
-</div>
-</div>
-
-## 2025
-
-<div class="paper-box"><div class="paper-box-image"><div style="width:100%; max-width:400px"><div class="badge">SSRN preprint 2025</div><div aria-hidden="true" style="aspect-ratio:2 / 1"></div></div></div>
-<div class="paper-box-text" markdown="1">
-
-[Ecosystem disturbance vulnerability assessment considering human impact decoupling and temporal anomalies](https://doi.org/10.2139/ssrn.5876814) \\
-Haowei Mu, Shanchuan Guo, Bo Yuan, Licheng Liu, <strong style="color:#a04444">Wenpeng Zhao</strong>, Chenghan Yang, Dong Xu, Xuecao Li, Peijun Du<sup style="font-size:1.05em; font-weight:700; top:-0.25em">*</sup>
-
-<strong><em>SSRN preprint</em></strong>, 2025.
-
-[**Paper**](https://doi.org/10.2139/ssrn.5876814)
-
-- We examined how temporal anomalies can help distinguish human impacts from other sources of ecosystem disturbance.
 </div>
 </div>
 
@@ -106,7 +90,7 @@ Haowei Mu, Shanchuan Guo, Bo Yuan, Licheng Liu, <strong style="color:#a04444">We
 
 ## 2023
 
-<div class="paper-box"><div class="paper-box-image"><div style="width:100%; max-width:400px"><div class="badge">J. Glaciol. Geocryol. 2023</div><div aria-hidden="true" style="aspect-ratio:2 / 1"></div></div></div>
+<div class="paper-box"><div class="paper-box-image"><div style="width:100%; max-width:400px"><div class="badge">J. Glaciol. Geocryol. 2023</div><a href="images/qilian-2023.png"><img src="images/qilian-2023.png" width="100%" style="display:block; aspect-ratio:2 / 1; object-fit:cover" alt="Qilian Mountains study area, elevation, rivers and monitoring stations"></a></div></div>
 <div class="paper-box-text" markdown="1">
 
 [Spatial-temporal variability of ecosystem services in Qilian Mountains from 2000 to 2020](https://doi.org/10.7522/j.issn.1000-0240.2023.0091) \\
