@@ -1,0 +1,28 @@
+name: Visitor totals
+on:
+  schedule:
+    - cron: '17,47 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/visitors.cjs', '.github/workflows/visitors.yml']
+permissions:
+  contents: write
+concurrency: visitor-totals
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read public totals and publish only changes
+        run: |
+          git fetch origin refs/heads/visitor-data
+          git worktree add --detach ../stats FETCH_HEAD
+          node .github/visitors.cjs ../stats/count.json
+          cd ../stats
+          git add count.json
+          if ! git diff --cached --quiet; then
+            git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Refresh visitor totals"
+            git push origin HEAD:refs/heads/visitor-data
+          fi
