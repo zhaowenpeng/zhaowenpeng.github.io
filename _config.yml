@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Wenpeng Zhao (赵文鹏)"
-description              : "Nanjing University PhD candiadate"
+description              : "Nanjing University"
 repository               : "zhaowenpeng/zhaowenpeng.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,7 +23,7 @@ baidu_site_verification  : code-ZxFK3f4pfb
 author:
   name             : "Wenpeng Zhao (赵文鹏)"
   avatar           : "images/zwp_profile.png"
-  bio              : "waiting for update..."
+  bio              : "PhD Candidate"
   location         : "Suzhou, China"
   employer         :
   pubmed           : 

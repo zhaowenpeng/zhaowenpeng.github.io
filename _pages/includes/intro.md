@@ -1,16 +1,17 @@
-waiting for update...
-
-<!-- 
-I am a second-year Ph.D. student in the State Key Laboratory of Information Engineering in Surveying, Mapping, and Remote Sensing, Wuhan University (武汉大学 测绘遥感信息工程国家重点实验室). I received the B.S. degree in communication engineering in 2020 from Wuhan University (武汉大学 电子信息学院). My research interest includes land cover mapping and large-scale Earth observation applications. I am looking for a post-doc position.
-
-I work at TikTok <img src='./images/tiktok.png' style='width: 6em;'> as a speech research scientist now in Singapore. 
-
-I am now working on TTS, music generation, speech translation and audio-driven talking face generation research. If you are seeking any form of **academic cooperation**, please feel free to email me at [ren.yi@bytedance.com](mailto:ren.yi@bytedance.com).
-
-I graduated from [Chu Kochen Honors College](http://ckc.zju.edu.cn/ckcen/main.htm), Zhejiang University (浙江大学竺可桢学院) with a bachelor's degree and from the Department of Computer Science and Technology, Zhejiang University (浙江大学计算机科学与技术学院) with a master's degree, advised by [Zhou Zhao (赵洲)](https://person.zju.edu.cn/zhaozhou). I also collaborate with [Xu Tan (谭旭)](https://www.microsoft.com/en-us/research/people/xuta/), [Tao Qin (秦涛)](https://www.microsoft.com/en-us/research/people/taoqin/) and [Tie-yan Liu (刘铁岩)](https://www.microsoft.com/en-us/research/people/tyliu/) from [Microsoft Research Asia](https://www.microsoft.com/en-us/research/group/machine-learning-research-group/) <img src='./images/microsoft_logo.svg' style="width: 4em;"> closely. 
-
-I won the [Baidu Scholarship](https://baike.baidu.com/item/%E7%99%BE%E5%BA%A6%E5%A5%96%E5%AD%A6%E9%87%91/9929412) (10 candidates worldwide each year) and [ByteDance Scholars Program](https://ur.bytedance.com/scholarship) (10 candidates worldwide each year) in 2020 and was selected as one of [the top 100 AI Chinese new stars](https://mp.weixin.qq.com/s?__biz=MzA4NzQ5MTA2NA==&mid=2653639431&idx=1&sn=25b6368c1954419b9090840347d9a27d&chksm=8be75b90bc90d286a5af3ef8e610e822d705dc3cf4382b45e3f14489f3e7ec4fd8c95ed0eceb&mpshare=1&scene=2&srcid=0511LMlj9Qv9DeIZAjMjYAU9&sharer_sharetime=1620731348139&sharer_shareid=631c113940cb81f34895aa25ab14422a#rd) and AI Chinese New Star Outstanding Scholar (10 candidates worldwide each year). 
-
-My research interest includes speech synthesis, neural machine translation and automatic music generation. I have published 50+ papers <a href='https://scholar.google.com/citations?user=4FA6C0AAAAAJ'><img src="https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FRayeRen%2Frayeren.github.io@google-scholar-stats%2Fgs_data_shieldsio.json&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a> at the top international AI conferences such as NeurIPS, ICML, ICLR, KDD. 
-
-To promote the communication among the Chinese ML & NLP community, we (along with other 11 young scholars worldwide) founded the [MLNLP community](https://space.bilibili.com/168887299) in 2021. I am honored to be one of the chairs of the MLNLP committee. -->
+<header class="wz-intro">
+  <p class="wz-kicker">Earth observation · Remote sensing</p>
+  <h1>Wenpeng Zhao <span lang="zh">赵文鹏</span></h1>
+  <p>I am a PhD candidate at Nanjing University. I use satellite imagery to map agricultural fields and track how land cover changes over time.</p>
+  <p>My research asks how we can trace individual field boundaries across large regions when detailed maps are scarce. I combine weak supervision and foundation models to learn from coarse labels, and use satellite time series to identify when and where changes occur.</p>
+</header>
+<h2 id="research">Research highlights</h2>
+<div class="wz-feature">
+  <a href="images/wspe.jpg"><img src="images/wspe.jpg" alt="WSPE workflow from coarse labels to parcel boundaries" width="1100" height="1368"></a>
+  <div>
+    <p class="wz-kicker">Agricultural mapping · 2026</p>
+    <h3>From 10 m labels to 0.5 m field boundaries</h3>
+    <p>WSPE uses coarse maps to guide field delineation in very high resolution images. It combines TabPFN and SAM 2 to generate training labels, then corrects noisy labels before training a boundary detection network.</p>
+    <p>We evaluated the method across nine agricultural zones in China and on the AI4Boundaries and FGFD datasets.</p>
+    <a href="https://doi.org/10.1016/j.isprsjprs.2026.01.030">Read the paper</a> · <a href="https://github.com/zhaowenpeng/WSPE">WSPE on GitHub</a>
+  </div>
+</div>
